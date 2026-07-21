@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <remote
+        name="gitlab"
+        fetch="https://gitlab.com/" />
+
+    <!-- Device -->
+    <project
+        name="Larry-ROM-Archive/device_oneplus_larry"
+        path="device/oneplus/larry"
+        remote="github"
+        revision="16.2-luna" />
+
+    <project
+        name="Larry-ROM-Archive/device_oneplus_sm6375-common"
+        path="device/oneplus/sm6375-common"
+        remote="github"
+        revision="16.2-lunaris" />
+
+    <!-- Vendor -->
+    <project
+        name="TheMuppets/proprietary_vendor_oneplus_larry"
+        path="vendor/oneplus/larry"
+        remote="github" />
+
+    <project
+        name="TheMuppets/proprietary_vendor_oneplus_sm6375-common"
+        path="vendor/oneplus/sm6375-common"
+        remote="github" />
+
+    <!-- Kernel -->
+    <project
+        name="Larry-ROM-Archive/kernel_oneplus_sm6375"
+        path="kernel/oneplus/sm6375"
+        remote="github" />
+
+    <!-- Hardware -->
+    <project
+        name="oscaro-resources/hardware_oplus"
+        path="hardware/oplus"
+        remote="github" />
+
+    <!-- Packages -->
+    <project
+        name="Larry-ROM-Archive/packages_apps_GameBar"
+        path="packages/apps/GameBar"
+        remote="github" />
+
+    <!-- Browser -->
+    <project
+        name="GrapheneOS/platform_external_vanadium"
+        path="external/vanadium"
+        remote="gitlab"
+        clone-depth="1" />
+
+</manifest>
